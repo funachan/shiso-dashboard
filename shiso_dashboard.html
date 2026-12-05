@@ -94,7 +94,7 @@
     <h1>🏙 宍粟市 人口推移ダッシュボード</h1>
     <div class="subtitle">住民基本台帳データに基づく人口分析</div>
   </div>
-  <div class="updated">基準日：令和8年10月31日<br>データ期間：平成23年4月〜令和8年10月</div>
+  <div class="updated">基準日：令和8年11月30日<br>データ期間：平成23年4月〜令和8年11月</div>
 </header>
 
 <div class="container">
@@ -138,12 +138,12 @@
   <!-- Charts Row 2: Aging + Town share -->
   <div class="chart-grid">
     <div class="chart-card">
-      <div class="chart-title">👴 町別 高齢化率・年少人口比率（令和8年10月）</div>
+      <div class="chart-title">👴 町別 高齢化率・年少人口比率（令和8年11月）</div>
       <canvas id="agingChart" height="200"></canvas>
       <p class="note">全国平均（2024年）：65歳以上 約29.3%　0〜14歳 約11.4%</p>
     </div>
     <div class="chart-card">
-      <div class="chart-title">🏘 町別 人口構成比（令和8年10月）</div>
+      <div class="chart-title">🏘 町別 人口構成比（令和8年11月）</div>
       <canvas id="pieChart" height="200"></canvas>
     </div>
   </div>
@@ -381,10 +381,18 @@ const MONTHLY_DATA = [
   { date:"2026-08", total:32474, yamazaki:20790, ichimiya:6650, haga:2797, chigusa:2237 },
   { date:"2026-09", total:32440, yamazaki:20759, ichimiya:6639, haga:2807, chigusa:2235 },
   { date:"2026-10", total:32400, yamazaki:20737, ichimiya:6634, haga:2804, chigusa:2225 },
+  { date:"2026-11", total:32328, yamazaki:20692, ichimiya:6630, haga:2792, chigusa:2214 },
 ];
 
 // 高齢化・年齢構成データ（5歳階級Excelから。最新月分を更新）
 const AGE_DATA = {
+  "2026-11": {
+    yamazaki: { total:20692, aged65:7347, young014:2138 },
+    ichimiya: { total:6630, aged65:2918, young014:521 },
+    haga:     { total:2792, aged65:1324, young014:167 },
+    chigusa:  { total:2214, aged65:1130, young014:142 },
+    total:    { total:32328, aged65:12719, young014:2968 },
+  },
   "2026-10": {
     yamazaki: { total:20737, aged65:7361, young014:2141 },
     ichimiya: { total:6634, aged65:2926, young014:522 },
